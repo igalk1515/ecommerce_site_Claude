@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(pnpm approve-builds:*)",
+      "Bash(echo:*)",
+      "Bash(python3:*)",
+      "Bash(npx prisma generate:*)",
+      "Bash(NEXT_BIN=\"/c/Users/igalw/OneDrive/Desktop/personalProject/ecommerce_site_Claude/node_modules/.pnpm/next@14.2.3_@babel+core@7.2_5399802bba656a5de4185f90ecf92902/node_modules/next/dist/bin/next\")",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd //c:*)",
+      "Bash(pnpm db:seed:*)",
+      "Bash(npx tsx:*)",
+      "Bash(findstr:*)",
+      "Bash(pnpm:*)"
+    ]
+  }
+}
